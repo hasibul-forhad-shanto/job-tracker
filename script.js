@@ -1,0 +1,1 @@
+let jobs=JSON.parse(localStorage.getItem('jobs')||'[]');function render(){document.getElementById('list').innerHTML=jobs.map(j=>`<li>${j.c} - ${j.r} | Status: Applied</li>`).join('');localStorage.setItem('jobs',JSON.stringify(jobs))}function add(){jobs.push({c:document.getElementById('c').value,r:document.getElementById('r').value});render()}render()
